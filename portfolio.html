@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Selsebila Seifu | Frontend Web Developer</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Animate.css for extra polish -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+ <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-container">
+    <div class="logo">Selsebila Seifu</div>
+    <div class="menu-toggle" id="mobile-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge animate__animated animate__fadeInUp"><i class="fas fa-code"></i> frontend craftsman</div>
+        <h1 class="animate__animated animate__fadeInUp">Selsebila Seifu<br><span class="gradient-text">Frontend Web Developer</span></h1>
+        <p class="animate__animated animate__fadeInUp animate__delay-1s">I build fluid, responsive, and delightful web interfaces. Specialized in React, modern CSS, and interactive design.</p>
+        <div class="btn-group animate__animated animate__fadeInUp animate__delay-2s">
+          <a href="#projects" class="btn-primary">Explore work <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="btn-outline">Let's connect</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://placehold.co/600x600/e0cfbf/c1724a?text=Selsebila" alt="Selsebila Seifu" onerror="this.src='Sels.jpg'">
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-wrapper fade-up">
+        <div class="about-text">
+          <p>✨ Hi, I'm <strong>Selsebila Seifu</strong> — a passionate Frontend Web Developer .l am a Computer Science student at jimmaUniversity</p>
+          <p>🚀 I specialize in HTML5, CSS and javascript. I love adding animation and responsiveness ideas into interactive realities. </p>
+          <p>🌍 I believe in open source, mentorship, and continuous learning. </p>
+          <div class="resume-note" id="resumeDemoBtn"><i class="fas fa-file-pdf"></i> View resume preview</div>
+        </div>
+        <div style="flex:0.7; text-align:center;">
+          <i class="fas fa-laptop-code" style="font-size:5rem; color:#c49a78;"></i>
+          <p style="margin-top:1rem;"><i class="fas fa-trophy"></i> </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Tech Stack & Tools</h2>
+      <div class="skills-grid" id="skillsContainer"></div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="projects-grid" id="projectsContainer"></div>
+    </div>
+  </section>
+
+  
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Let's work together</h2>
+      <div class="contact-wrapper fade-up">
+        <div class="contact-info">
+          <h3>Get in touch</h3>
+          <p>I'm available for freelance, collaborations, or full-time opportunities. Let's create something amazing together.</p>
+          <div class="contact-details-list">
+            <div class="contact-detail"><i class="fas fa-envelope"></i><span>hadiqasefu@gmail.com</span></div>
+            <div class="contact-detail"><i class="fab fa-github"></i><span>https://github.com/1677890</span></div>
+            <div class="contact-detail"><i class="fas fa-phone-alt"></i><span>+251 907161829</span></div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <!-- CHANGED: Added action and method to receive messages -->
+          <form action="https://formsubmit.co/hadiqasefu@gmail.com" method="POST" id="contactForm">
+            <!-- These hidden fields make FormSubmit work properly -->
+            <input type="hidden" name="_subject" value="New Message from Selsebila's Portfolio!">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            
+            <div class="form-group"><input type="text" name="name" id="name" placeholder="Full name *" required></div>
+            <div class="form-group"><input type="email" name="email" id="email" placeholder="Email address *" required></div>
+            <div class="form-group"><textarea rows="4" name="message" id="message" placeholder="Tell me about your project or idea... *" required></textarea></div>
+            <button type="submit" class="btn-submit">Send message <i class="fas fa-paper-plane"></i></button>
+            <div id="formFeedback" class="form-message"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>© 2025 Selsebila Seifu — Crafted with <i class="fas fa-heart" style="color:#c1724a;"></i> and modern web magic</p>
+</footer>
+
+<script>
+  // Skills Data
+  const skillsList = [
+    { name: "JavaScript", icon: "fab fa-js" }, 
+    { name: "HTML5", icon: "fab fa-html5" }, 
+    { name: "CSS", icon: "fab fa-css" }, 
+  ];
+
+  const projectsData = [
+    {
+      title: "Quran memorization app",
+      description: " It provides easy access to Surahs, repetition tools, audio recitations, and progress tracking to support effective and organized memorization.",
+      tech: ["React", "HTML", "CSS","JavaScript"],
+      imgBg: "linear-gradient(135deg, #F9D8C6, #E0B894)"
+    },
+    {
+      title: "Educational website",
+      description: "online learning platform designed to provide students and learners with access to educational resources, courses, registration system",
+      tech: ["HTML", "CSS","JavaScript"],
+      imgBg: "linear-gradient(135deg, #C3D8E0, #9FB7C9)"
+    },
+    {
+      title: "small projects",
+      description: " like Hajj and Umrah website, weather app",
+      tech: ["HTML", "CSS", "JavaScript"],
+      imgBg: "linear-gradient(135deg, #DCCFBC, #C5AD93)"
+    }
+  ];
+
+  const skillsContainer = document.getElementById('skillsContainer');
+  const projectsContainer = document.getElementById('projectsContainer');
+
+  function renderSkills() {
+    skillsContainer.innerHTML = '';
+    skillsList.forEach(skill => {
+      const card = document.createElement('div');
+      card.className = 'skill-card fade-up';
+      card.innerHTML = `<i class="${skill.icon}"></i> ${skill.name}`;
+      skillsContainer.appendChild(card);
+    });
+  }
+
+  function renderProjects() {
+    projectsContainer.innerHTML = '';
+    projectsData.forEach(proj => {
+      const card = document.createElement('div');
+      card.className = 'project-card fade-up';
+      const imgDiv = document.createElement('div');
+      imgDiv.className = 'project-img';
+      imgDiv.style.background = proj.imgBg;
+      const infoDiv = document.createElement('div');
+      infoDiv.className = 'project-info';
+      const techSpan = proj.tech.map(t => `<span class="tech-badge">${t}</span>`).join('');
+      infoDiv.innerHTML = `
+        <h3>${proj.title}</h3>
+        <p>${proj.description}</p>
+        <div class="project-tech">${techSpan}</div>
+      `;
+      card.appendChild(imgDiv);
+      card.appendChild(infoDiv);
+      projectsContainer.appendChild(card);
+    });
+  }
+
+  // Intersection Observer for fade-up
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('appear');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: "0px 0px -30px 0px" });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Mobile menu
+  const mobileBtn = document.getElementById('mobile-menu');
+  const navLinksEl = document.getElementById('nav-links');
+  mobileBtn.addEventListener('click', () => {
+    navLinksEl.classList.toggle('active');
+    const icon = mobileBtn.querySelector('i');
+    if (navLinksEl.classList.contains('active')) {
+      icon.classList.remove('fa-bars');
+      icon.classList.add('fa-times');
+    } else {
+      icon.classList.remove('fa-times');
+      icon.classList.add('fa-bars');
+    }
+  });
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinksEl.classList.remove('active');
+      const icon = mobileBtn.querySelector('i');
+      icon.classList.remove('fa-times');
+      icon.classList.add('fa-bars');
+    });
+  });
+
+  // Smooth scroll offset
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const targetId = this.getAttribute('href');
+      if (targetId === "#" || targetId === "") return;
+      const target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        const offset = 80;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top, behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Contact form handler - UPDATED to work with FormSubmit
+  const form = document.getElementById('contactForm');
+  const feedbackDiv = document.getElementById('formFeedback');
+  
+  form.addEventListener('submit', (e) => {
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+    
+    if (!name || !email || !message) {
+      e.preventDefault();
+      feedbackDiv.innerHTML = '<span style="color:#c55a3a;">⚠️ Please fill all fields.</span>';
+      return false;
+    }
+    if (!email.includes('@') || !email.includes('.')) {
+      e.preventDefault();
+      feedbackDiv.innerHTML = '<span style="color:#c55a3a;">⚠️ Valid email required.</span>';
+      return false;
+    }
+    
+    // Show sending message - let the form submit to FormSubmit
+    feedbackDiv.innerHTML = '<span style="color:#c1724a;">📤 Sending...</span>';
+    // Allow the form to submit naturally to FormSubmit
+    return true;
+  });
+
+  // Resume preview
+  const resumeBtn = document.getElementById('resumeDemoBtn');
+  resumeBtn.addEventListener('click', () => {
+    alert("📄 Selsebila Seifu — Frontend Developer\nExperience:  performance optimization, animations. Education: BSc in Computer Science. (Demo preview)");
+  });
+
+  renderSkills();
+  renderProjects();
+  setTimeout(() => {
+    document.querySelectorAll('.fade-up').forEach(el => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 80) el.classList.add('appear');
+    });
+  }, 200);
+  window.addEventListener('scroll', () => {
+    document.querySelectorAll('.fade-up:not(.appear)').forEach(el => {
+      if (el.getBoundingClientRect().top < window.innerHeight - 80) el.classList.add('appear');
+    });
+  });
+
+  // Active nav highlight
+  const sections = document.querySelectorAll('section[id]');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    const scrollY = window.scrollY + 100;
+    sections.forEach(sec => {
+      const top = sec.offsetTop, height = sec.offsetHeight;
+      if (scrollY >= top && scrollY < top + height) current = sec.getAttribute('id');
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.style.color = '';
+      if (link.getAttribute('href') === `#${current}`) link.style.color = '#c1724a';
+    });
+  });
+</script>
+</body>
+</html>
